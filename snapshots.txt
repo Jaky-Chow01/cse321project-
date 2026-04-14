@@ -1,0 +1,18 @@
+Initial Process Table
+PID	PPID	STATE		EXIT_STATUS
+-------------------------------------
+1	0	RUNNING	-
+Thread 1 calls pm_kill 2
+PID	PPID	STATE		EXIT_STATUS
+-------------------------------------
+1	0	RUNNING	-
+2	1	ZOMBIE	-1
+3	2	RUNNING	-
+4	2	RUNNING	-
+Thread 1 calls pm_kill 2
+PID	PPID	STATE		EXIT_STATUS
+-------------------------------------
+1	0	RUNNING	-
+2	1	ZOMBIE	-1
+3	2	RUNNING	-
+4	2	RUNNING	-

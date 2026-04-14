@@ -1,0 +1,5 @@
+fork 2
+kill 2
+ps 
+exit 1
+ps

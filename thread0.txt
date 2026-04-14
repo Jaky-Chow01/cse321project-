@@ -1,0 +1,5 @@
+ps 
+fork 1 
+fork 2
+wait 1
+ps

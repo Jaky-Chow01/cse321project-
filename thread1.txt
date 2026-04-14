@@ -1,0 +1,3 @@
+fork 2
+kill 2
+ps 

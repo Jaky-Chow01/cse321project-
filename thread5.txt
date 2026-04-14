@@ -1,0 +1,7 @@
+fork 1
+fork 1
+fork 1
+ps
+sleep 2
+kill 7
+ps
